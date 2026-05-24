@@ -1,0 +1,20 @@
+[
+  {"text": "A resistor limits the electric current flowing in the circuit.", "expected": "radio_electronics"},
+  {"text": "The bipolar transistor amplifies the input signal at its output.", "expected": "radio_electronics"},
+  {"text": "An antenna receives electromagnetic waves from the air.", "expected": "radio_electronics"},
+  {"text": "An integrated circuit contains thousands of transistors on a silicon die.", "expected": "radio_electronics"},
+
+  {"text": "This algorithm has O(n log n) time complexity.", "expected": "programming"},
+  {"text": "Python supports object-oriented and functional programming paradigms.", "expected": "programming"},
+  {"text": "The compiler translates source code into machine code for the processor.", "expected": "programming"},
+  {"text": "The linked-list data structure stores elements in sequential order.", "expected": "programming"},
+
+  {"text": "A rolling bearing handles the radial load on the shaft.", "expected": "mechanical_engineering"},
+  {"text": "The internal combustion engine converts fuel into mechanical work.", "expected": "mechanical_engineering"},
+  {"text": "A gear transmits torque between the shafts of the reducer.", "expected": "mechanical_engineering"},
+  {"text": "A hydraulic drive uses pressurized fluid to move the mechanism.", "expected": "mechanical_engineering"},
+
+  {"text": "Today is a wonderful sunny day for a walk in the park.", "expected": "unknown"},
+  {"text": "My favorite borscht recipe contains beets and cabbage.", "expected": "unknown"},
+  {"text": "The football team won the match with a score of three to two.", "expected": "unknown"}
+]

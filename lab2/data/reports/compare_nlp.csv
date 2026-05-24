@@ -1,0 +1,9 @@
+source,week,stack,duration_sec,raw_tokens,after_stop,stopword_coverage_pct,unique_lemmas,jaccard_top_vs_other_stack
+pravda,week1,nltk,0.110,1184,869,26.6,658,0.667
+pravda,week1,spacy,0.807,1184,866,26.9,645,0.667
+pravda,week2,nltk,0.089,1176,860,26.9,662,0.429
+pravda,week2,spacy,0.811,1176,853,27.5,650,0.429
+korrespondent,week1,nltk,0.229,2941,2318,21.2,1280,0.667
+korrespondent,week1,spacy,2.146,2941,2298,21.9,1269,0.667
+korrespondent,week2,nltk,0.311,3669,2794,23.8,1421,0.429
+korrespondent,week2,spacy,2.608,3669,2796,23.8,1420,0.429
